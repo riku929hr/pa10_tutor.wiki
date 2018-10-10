@@ -6,8 +6,8 @@ If you do not understand ROS subscriber and publisher, please learn about sub/pu
 
 ## Clone and build pa10_ros package
 
-Please use this package with 
-For details about pa10_ros, see [here](https://github.com/noconocohr/pa10_ros)
+Please use this package with pa10_ros.  
+For details about pa10_ros, see [here](https://github.com/noconocohr/pa10_ros).
 
 ##  How to Use
 
