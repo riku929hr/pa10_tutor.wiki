@@ -18,3 +18,9 @@ By executing commands below, Rviz, which is visualization tool of ROS is activat
 ```shell
 roslaunch pa10_description display.launch
 ```
+
+Sample program is given in pa10_tutor/joint_state_pub.cpp. In initial settings, PA-10 moves from initial position (all of the joint angles are 0) to integral multiple of π/6. After launching master, run command below.
+
+```shell
+rosrun pa10_tutor joint_state_pub
+```
