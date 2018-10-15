@@ -13,8 +13,10 @@ Your presentation should include
 Your experimental results should include
 
 * Simulation Movie
-* Log Data (Joint Angles, End Effector states, etc.) Use gnuplot to make graphs.
-* Discussion
+* Log Data (Joint Angles, End Effector states, etc.)  
+  Use gnuplot to make graphs.
+* Discussion (MOST IMPORTANT)  
+  For discussion on your experiment, **please see handouts** I gave you.
 
 # Presentation Time
 
