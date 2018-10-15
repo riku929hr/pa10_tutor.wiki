@@ -16,10 +16,17 @@ For details about pa10_ros, see [here](https://github.com/noconocohr/pa10_ros).
 Run commands below in the terminal.
 
 ```bash
+# Clone pa10_tutor package into your workspace
 cd ~/catkin_ws/src
 git clone https://github.com/noconocohr/pa10_tutor.git
+
 cd ~/catkin_ws
+
+# Build (Compile)
 catkin_make
+
+# Reload the ROS PATH
+source ~/catkin_ws/devel/setup.bash #change setup.zsh if you use zsh.
 ```
 
 ## 3. Launch programs
