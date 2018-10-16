@@ -45,7 +45,7 @@ Sample program is given in pa10_tutor/joint_state_pub.cpp. In initial settings, 
 rosrun pa10_tutor joint_state_pub
 ```
 
-# Launch Gazebo(physics simulator on ROS) 
+### Launch Gazebo(physics simulator on ROS) 
 
 If you use the native environment of Ubuntu, you can launch Gazebo in your computer.
 
