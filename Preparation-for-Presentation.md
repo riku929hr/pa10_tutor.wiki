@@ -29,7 +29,7 @@ Your experimental results should include
 
 ## Record your simulation
 
-You may want to use "simplescreenrecorder". Please google how to use.
+You may want to use [simplescreenrecorder](http://www.maartenbaert.be/simplescreenrecorder/). Please google how to use.
 
 ## Data Visualization (Make Graphs)
 
