@@ -4,7 +4,7 @@ Your presentation should include
 
 * Agenda
 * Aim of this training
-* What you do on this training
+* What you have done in this training
   * FK/IK
   * Joint Mode
   * End Mode
