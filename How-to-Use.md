@@ -4,7 +4,7 @@
 
 You will use a physics simulator "Gazebo", which is offered by ROS. However, you cannot use Gazebo if you use Ubuntu in Virtual machine. If you are a virtual machine user, please launch Rviz(Visualization tools, not a simulator) and confirm your program.
 
-If you have time to examine your program in "Gazebo", advisers will offer you a native environment.
+If you have time to execute your program in "Gazebo", advisers will offer you a native environment.
 
 ## 1. Clone and build pa10_ros package
 
@@ -52,3 +52,22 @@ If you use the native environment of Ubuntu, you can launch Gazebo in your compu
 If you have installed Ubuntu in the virtual environment, please use share PC and confirm your program. Do not forget to record data.
 
 Coming soon...
+
+<!--
+## 4. Data Handling
+
+### Data Logger
+
+You may have to log data of the manipulator. You can use data logger node by running command below.
+
+```bash
+roscd pa10_tutor/script
+
+# make python scripts executable
+chmod 755 pa10_logger.py
+
+rosrun pa10_tutor ~.py
+```
+
+This node outputs the states of the endeffector about the time as csv format. The output file `pa10_log.csv` will be generated in `pa10_tutor/script` folder. 
+-->
