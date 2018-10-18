@@ -66,8 +66,16 @@ roscd pa10_tutor/script
 # make python scripts executable
 chmod 755 pa10_logger.py
 
-rosrun pa10_tutor ~.py
+rosrun pa10_tutor pa10_logger.py
 ```
 
+If you have some problems with executing `pa10_logger.py`, please run commands below in the `script` folder.
+
+```bash
+python pa10_logger.py
+``` 
+
 This node outputs the states of the endeffector about the time as csv format. The output file `pa10_log.csv` will be generated in `pa10_tutor/script` folder. 
+
+
 -->
