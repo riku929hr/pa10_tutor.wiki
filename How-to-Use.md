@@ -33,6 +33,12 @@ source ~/catkin_ws/devel/setup.bash #change setup.zsh if you use zsh.
 
 ### Launch Rviz(Visualization tools of ROS)
 
+#### Older Version
+
+This instruction is older version. When I did the manipulator training in the last time, I offered program below.
+
+*Please skip this instruction and go to "New version"*
+
 By executing commands below, Rviz, which is visualization tool of ROS is activated, and appears PA-10 model．
 
 ```shell
@@ -45,6 +51,16 @@ Sample program is given in pa10_tutor/joint_state_pub.cpp. In initial settings, 
 rosrun pa10_tutor joint_state_pub
 ```
 
+#### New Version
+
+For those who will start manipulator training from this autumn, please use this program below.
+
+The new sample program is given in `pa10_tutor/joint_pub_moveit.cpp`. In initial settings, PA-10 moves from initial position (all of the joint angles are 0) to integral multiple of π/12. After launching master, run command below.
+
+```bash
+rosrun pa10_tutor joint_pub_moveit
+```
+
 ### Launch Gazebo(physics simulator on ROS) 
 
 If you use the native environment of Ubuntu, you can launch Gazebo in your computer.
@@ -53,11 +69,13 @@ If you have installed Ubuntu in the virtual environment, please use share PC and
 
 Coming soon...
 
-<!--
+
 ## 4. Data Handling
 
 ### Data Logger
 
+Coming Soon...
+<!-- 
 You may have to log data of the manipulator. You can use data logger node by running command below.
 
 ```bash
@@ -73,9 +91,6 @@ If you have some problems with executing `pa10_logger.py`, please run commands b
 
 ```bash
 python pa10_logger.py
-``` 
+```
 
-This node outputs the states of the endeffector about the time as csv format. The output file `pa10_log.csv` will be generated in `pa10_tutor/script` folder. 
-
-
--->
+This node outputs the states of the endeffector about the time as csv format. The output file `pa10_log.csv` will be generated in `pa10_tutor/script` folder. -->
