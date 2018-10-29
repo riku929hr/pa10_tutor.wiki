@@ -88,7 +88,7 @@ roslaunch pa10_moveit_config pa10_moveit.launch
 ### Data Logger
 
 Coming Soon...
-<!--
+
 You may have to log data of the manipulator. You can use data logger node by running command below.
 
 ```bash
@@ -106,4 +106,4 @@ If you have some problems with executing `pa10_logger.py`, please run commands b
 python pa10_logger.py
 ```
 
-This node outputs the states of tmhe endeffector about the time as csv format. The output file `pa10_log.csv` will be generated in `pa10_tutor/script` folder. -->
+This node outputs the states of tmhe endeffector about the time as csv format. The output file `pa10_log.csv` will be generated in `pa10_tutor/script` folder.
