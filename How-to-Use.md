@@ -87,8 +87,6 @@ roslaunch pa10_moveit_config pa10_moveit.launch
 
 ### Data Logger
 
-Coming Soon...
-
 You may have to log data of the manipulator. You can use data logger node by running command below.
 
 ```bash
